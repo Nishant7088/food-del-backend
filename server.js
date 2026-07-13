@@ -23,8 +23,8 @@ app.use(cors({
         "http://localhost:5174",
         "http://localhost:5175",
         // Add your deployed Vercel URLs here after deployment, e.g.:
-        // "https://tomato-food.vercel.app",
-        // "https://tomato-admin.vercel.app",
+        "https://food-del-frontend-six-ruddy.vercel.app/",
+        "https://food-del-admin-ebon.vercel.app/",
     ],
     credentials: true,
 }));
