@@ -18,13 +18,11 @@ app.use(compression());
 app.use(express.json());
 
 app.use(cors({
-    origin: [
+   origin: [
+        "https://food-del-frontend-six-ruddy.vercel.app",   // ← exact frontend URL from screenshot
+        "https://food-del-admin-ebon.vercel.app",            // ← exact admin URL from screenshot
         "http://localhost:5173",
         "http://localhost:5174",
-        "http://localhost:5175",
-        // Add your deployed Vercel URLs here after deployment, e.g.:
-        "https://food-del-frontend-six-ruddy.vercel.app/",
-        "https://food-del-admin-ebon.vercel.app/",
     ],
     credentials: true,
 }));
